@@ -1,0 +1,54 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f4f8;
+}
+
+/* Header Styles */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #fff;
+    z-index: 1000; /* Supaya header berada di atas konten lainnya */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Gaya gambar kecil */
+.img-small {
+    max-width: 70%; /* Atur sesuai kebutuhan */
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Memusatkan gambar */
+}
+
+/* ... (CSS lain yang sudah ada) ... */
+
+/* Main Content Styles */
+main {
+    padding: 2rem;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro-text {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.intro-paragraph {
+    width: 45%;
+}
+
+.footer {
+    background-color: #003366; /* Warna biru */
+    color: white;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+/* ... (CSS lain yang sudah ada) ... */

@@ -1,0 +1,27 @@
+/* Background Telur Asin */
+body {
+    background: linear-gradient(45deg, #ffffff, #fdfdfd);
+    background-size: 400% 400%;
+    animation: gradientAnimation 10s ease infinite;
+    color: #333; /* Teks dengan warna kontras untuk visibilitas */
+}
+
+/* Animasi Gradient */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Memastikan bahwa bagian konten dan lainnya tetap terlihat dengan baik */
+section, .container, .card, .info-item, .carousel-item {
+    background-color: rgba(255, 255, 255, 0.8); /* Memberikan transparansi untuk latar belakang */
+    padding: 20px;
+    border-radius: 10px;
+}

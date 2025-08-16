@@ -1,0 +1,23 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+    public function up()
+    {
+        if (!Schema::hasColumn('transactions', 'cancel_reason')) {
+            Schema::table('transactions', function (Blueprint $table) {
+                $table->string('cancel_reason')->nullable()->after('status_transaksi');
+            });
+        }
+    }
+    
+    public function down()
+    {
+        Schema::table('transactions', function (Blueprint $table) {
+            $table->dropColumn('cancel_reason');
+        });
+    }
+};

@@ -1,0 +1,128 @@
+/* Bagian Pesan Direksi */
+.pesan-direksi {
+    background-color: #f7f9fc; /* Latar belakang lembut untuk kesan modern */
+    padding: 50px 0;
+}
+
+.direksi-card {
+    background-color: #ffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(11, 30, 136, 0.863);
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.direksi-header h2 {
+    font-size: 32px;
+    color: #003366;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.direksi-body {
+    margin-bottom: 30px;
+}
+
+.direksi-body img {
+    width: 180px; /* Ukuran gambar yang lebih pas dan tidak terlalu besar */
+    height: 180px;
+    border-radius: 50%; /* Membuat gambar menjadi bulat */
+    object-fit: cover;
+    border: 4px solid #003366; /* Border yang lebih tipis dan elegan */
+    margin-bottom: 15px;
+}
+
+.nama-direksi {
+    font-size: 24px;
+    color: #003366;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.direksi-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333;
+    text-align: justify;
+    margin: 0 auto;
+    max-width: 850px; /* Batasan lebar agar teks lebih rapi */
+    padding: 0 15px; /* Menambahkan padding untuk jarak teks dengan sisi kontainer */
+}
+
+.direksi-text p {
+    margin-bottom: 20px;
+}
+
+.direksi-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsif */
+@media (max-width: 992px) {
+    .direksi-header h2 {
+        font-size: 28px;
+    }
+
+    .direksi-body img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .nama-direksi {
+        font-size: 20px;
+    }
+
+    .direksi-text {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .direksi-card {
+        padding: 20px;
+    }
+
+    .direksi-header h2 {
+        font-size: 26px;
+    }
+
+    .direksi-body img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .nama-direksi {
+        font-size: 18px;
+    }
+
+    .direksi-text {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .direksi-card {
+        padding: 15px;
+    }
+
+    .direksi-header h2 {
+        font-size: 24px;
+    }
+
+    .direksi-body img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .nama-direksi {
+        font-size: 16px;
+    }
+
+    .direksi-text {
+        font-size: 13px;
+    }
+}

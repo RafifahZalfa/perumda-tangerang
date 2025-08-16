@@ -1,0 +1,29 @@
+
+body {
+    padding-top: 120px; /* Sesuaikan dengan tinggi banner Anda */
+}
+
+.banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999; /* Pastikan banner berada di atas konten lainnya */
+    background-color: white;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.container-fluid {
+    overflow: visible;
+}

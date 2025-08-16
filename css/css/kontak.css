@@ -1,0 +1,52 @@
+/* style.css */
+
+/* Gambar */
+.side-image {
+    width: 100%; /* Memastikan gambar memenuhi kontainer */
+    max-width: 450px; /* Meningkatkan lebar gambar untuk ukuran yang lebih besar */
+    height: auto;
+    object-fit: cover; /* Gambar akan terpotong dan proporsional */
+    border-radius: 10px; /* Sudut gambar dibulatkan */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Bayangan yang lebih lembut */
+}
+
+/* Kolom Form dan Gambar Sejajar */
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px; /* Menambahkan jarak lebih besar antara form dan gambar */
+}
+
+/* Teks di bawah gambar */
+.image-caption {
+    font-size: 1rem; /* Ukuran font yang nyaman */
+    color: #333; /* Warna teks yang gelap */
+    margin-top: 15px; /* Memberi jarak antara gambar dan teks */
+    text-align: center; /* Teks ditengah */
+    line-height: 1.6; /* Jarak antar baris untuk teks */
+    font-weight: normal; /* Mengatur bobot font agar tidak terlalu tebal */
+}
+
+/* Responsif untuk teks */
+@media (max-width: 992px) {
+    .contact-content {
+        flex-direction: column; /* Menumpuk kolom gambar dan form pada layar kecil */
+        align-items: center;
+        gap: 20px; /* Mengurangi jarak antara elemen */
+    }
+
+    .contact-info, form {
+        flex: 0 0 80%; /* Menyesuaikan lebar gambar dan form menjadi 80% */
+    }
+
+    .side-image {
+        max-width: 100%; /* Membuat gambar memenuhi kontainer secara responsif */
+        max-height: 350px; /* Membatasi tinggi gambar */
+    }
+
+    .image-caption {
+        font-size: 0.9rem; /* Mengurangi ukuran font untuk layar kecil */
+    }
+}
+

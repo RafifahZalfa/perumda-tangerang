@@ -1,0 +1,39 @@
+/* CSS for the news section */
+.container {
+    max-width: 1200px; /* Set a max width for larger screens */
+    margin: auto; /* Center the container */
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0a0a0a; /* Set the title color */
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #333;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+.card-img-top {
+    object-fit: cover;
+    height: 200px; /* Control the height of the image */
+    width: 100%; /* Ensure the image covers the card width */
+    border-top-left-radius: 0.25rem; /* Rounded corners */
+    border-top-right-radius: 0.25rem; /* Rounded corners */
+}
+
+.btn-primary {
+    background-color: #0f0f0f; /* Customize button color */
+    border-color: #0d0d0e; /* Match border with button */
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
